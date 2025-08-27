@@ -1,10 +1,9 @@
 
 
-
 import React, { useState, useEffect } from 'react';
 import './youtube.css';
 
-// API endpoint
+
 const API_URL = "https://www.googleapis.com/youtube/v3/search?key=AIzaSyAPwcscF0Hx-8PuSg2wBMSvYkJRfMYzbdA&channelId=UC3yq3WDPYr3dCTPRxTxQnRw&part=snippet,id&order=date&maxResults=6";
 
 const Youtube = () => {

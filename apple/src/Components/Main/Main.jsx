@@ -1,4 +1,4 @@
-import React, {Component} from 'react';
+import React from 'react';
 
 import mac from '../../images/home/mac-laptop.jpg';
 import newIpad from '../../images/icons/new-ipad-logo.png';
@@ -10,7 +10,6 @@ import Youtube from '../Youtube/Youtube'
 
 
 const  Main=()=>{
-	
 		return (	
 		
 			<>

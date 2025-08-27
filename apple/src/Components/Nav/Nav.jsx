@@ -1,4 +1,4 @@
-import React, {Component} from 'react';
+import React from 'react';
 
 import logo from '../../images/icons/logo.png'
 import search from '../../images/icons/search-icon.png'
