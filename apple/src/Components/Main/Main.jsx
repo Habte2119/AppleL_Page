@@ -6,9 +6,6 @@ import newIpad from '../../images/icons/new-ipad-logo.png';
 import Youtube from '../Youtube/Youtube'
 
 
-
-
-
 const  Main=()=>{
 		return (	
 		

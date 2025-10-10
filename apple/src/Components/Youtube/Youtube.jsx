@@ -2,9 +2,9 @@
 
 import React, { useState, useEffect } from 'react';
 import './youtube.css';
+    //UCE_M8A5yxnLfW0KghEeajjw
 
-
-const API_URL = "https://www.googleapis.com/youtube/v3/search?key=AIzaSyAPwcscF0Hx-8PuSg2wBMSvYkJRfMYzbdA&channelId=UC3yq3WDPYr3dCTPRxTxQnRw&part=snippet,id&order=date&maxResults=6";
+const API_URL = "https://www.googleapis.com/youtube/v3/search?key=AIzaSyAPwcscF0Hx-8PuSg2wBMSvYkJRfMYzbdA&channelId=UCE_M8A5yxnLfW0KghEeajjw&part=snippet,id&order=date&maxResults=12";
 
 const Youtube = () => {
   const [youTubeVideos, setYouTubeVideos] = useState([]);
