@@ -6,8 +6,9 @@ import './youtube.css';
 
 const getApiUrl = () => {
   const apiKey = process.env.REACT_APP_YOUTUBE_API_KEY;
+  console.log('API Key check:', apiKey ? 'Found' : 'Not found');
   if (!apiKey) {
-    console.error('YouTube API key not found');
+    console.error('YouTube API key not found. Please add REACT_APP_YOUTUBE_API_KEY to environment variables.');
     return null;
   }
   return `https://www.googleapis.com/youtube/v3/search?key=${apiKey}&channelId=UCE_M8A5yxnLfW0KghEeajjw&part=snippet,id&order=date&maxResults=12`;
@@ -20,7 +21,7 @@ const Youtube = () => {
   useEffect(() => {
     const apiUrl = getApiUrl();
     if (!apiUrl) {
-      setError('API configuration error');
+      setError('YouTube API key not configured. Please contact administrator.');
       return;
     }
     fetch(apiUrl)
