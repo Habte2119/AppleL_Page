@@ -16,7 +16,7 @@ const  Main=()=>{
 						<div className="row h-100 align-items-center justify-content-center text-center">
 							<div className="col-12">
 								<div className="main-image-wrapper">
-									<img src={mac}/>
+									<img src={mac} alt="MacBook laptop"/>
 								</div>
 								
 
@@ -30,7 +30,7 @@ const  Main=()=>{
 
 								<div className="links-wrapper">
 									<ul>
-										<li><a href="">Add to calander</a></li>
+										<li><a href="#">Add to calendar</a></li>
 										
 									</ul> 
 								</div>
@@ -85,11 +85,11 @@ const  Main=()=>{
 								<div className="links-wrapper">
 									<ul>
 										<li><a href="">Learn more</a></li>
-										<li><a href="">Shope iPhpne</a></li>
+										<li><a href="#">Shop iPhone</a></li>
 									</ul> 
 								</div>
 								<div className="price-wrapper">
-									Built for Apple Intellegence.
+									Built for Apple Intelligence.
 								</div>
 							</div>				
 						</div>
