@@ -11,7 +11,7 @@ const Nav=()=>   {
 		  <nav className="navbar navbar-expand-lg navbar-light fixed-top header-wrapper">
 		    <div className="container">
 		      <a className="logo-link navbar-brand js-scroll-trigger" href="#">
-				<  img className='searchimg' src={logo} /></a>
+				<img className='searchimg' src={logo} alt="Apple Logo" /></a>
 
 		      <button className="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
 		        <span className="navbar-toggler-icon"></span>
@@ -28,12 +28,12 @@ const Nav=()=>   {
 					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Watch</a></li>
 					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Tv & Home</a></li>
 					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Music</a></li>
-					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Entertainmnet</a></li>
-					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Acceessories</a></li>
+					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Entertainment</a></li>
+					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Accessories</a></li>
 				
 					<li className="nav-item"><a className="nav-link js-scroll-trigger" href="#">Support</a></li>
-					<li><a className="search-link nav-link js-scroll-trigger" href="/search/"><img className='searchimg' src={search} /></a></li>
-					<li><a  className="cart-link nav-link js-scroll-trigger" href="/cart/"><img  className='searchimg'src={cart} /></a></li>
+					<li><a className="search-link nav-link js-scroll-trigger" href="/search/"><img className='searchimg' src={search} alt="Search" /></a></li>
+					<li><a className="cart-link nav-link js-scroll-trigger" href="/cart/"><img className='searchimg' src={cart} alt="Cart" /></a></li>
 		        </ul>
 		      </div>
 		    </div>

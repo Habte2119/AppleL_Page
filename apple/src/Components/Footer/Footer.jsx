@@ -59,12 +59,12 @@ const Footer=()=>  {
 								<li><a href="#">Apple Store Account</a></li>
 								<li><a href="#">iCloud.com</a></li>
 							</ul>	 */}
-							<h3>Intertaiment</h3>
+							<h3>Entertainment</h3>
 							<ul>
 								<li><a href="#">Apple One</a></li>
 								<li><a href="#">Apple TV+</a></li>
 								<li><a href="#">Apple Music</a></li>
-								<li><a href="#">Apple Arcarde</a></li>
+								<li><a href="#">Apple Arcade</a></li>
 								<li><a href="#">Apple Fitness+</a></li>
 								<li><a href="#">Apple News+</a></li>
 								<li><a href="#">Apple Podcast</a></li>
@@ -80,7 +80,7 @@ const Footer=()=>  {
 								<li><a href="#">Today at Apple</a></li>
 								<li><a href="#">Group Reservation</a></li>
 								<li><a href="#">Apple Camp</a></li>
-								<li><a href="#">Certifide Refurbished</a></li>
+								<li><a href="#">Certified Refurbished</a></li>
 								<li><a href="#">Apple Store App</a></li>
 								<li><a href="#">Refurbished and Clearance</a></li>
 								<li><a href="#">Financing</a></li>
@@ -124,14 +124,14 @@ const Footer=()=>  {
 								<li><a href="#">Environment</a></li>
 								<li><a href="#">Privacy</a></li>
 								<li><a href="#">Industry and Diversity</a></li>
-								<li><a href="#">Recal Equity & Jusice</a></li>
-								<li><a href="#">Supply Chine Inovation</a></li>
+								<li><a href="#">Racial Equity & Justice</a></li>
+								<li><a href="#">Supply Chain Innovation</a></li>
 							</ul>
 							<h3>About Apple</h3>
 							<ul>
 								<li><a href="#">Newsroom</a></li>
 								<li><a href="#">Apple Leadership</a></li>
-								<li><a href="#">Career Opportunityt</a></li>
+								<li><a href="#">Career Opportunity</a></li>
 								<li><a href="#">Investors</a></li>
 								<li><a href="#">Ethics and Compliance</a></li>
 								<li><a href="#">Events</a></li>
